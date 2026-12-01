@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+DENGBR25.parquet
+base_tratada.csv
